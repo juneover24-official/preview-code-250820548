@@ -1,7 +1,7 @@
 {
   "qq_number": "250820548",
   "group_number": "342524232",
-  "updated_at": "2026-10-03T06:09:01+00:00",
+  "updated_at": "2026-12-11T12:23:58+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -851,6 +851,13 @@
       "thumb": "允35_融合.bdi_py_26_light_thumb.png",
       "full": "允35_融合.bdi_py_26_light_thumb.png",
       "file_id": "81b814f675b22891d4103b547562b09e"
+    },
+    {
+      "name": "允32",
+      "file": "允32一.bdi",
+      "thumb": "允32一.bdi_py_26_light_thumb.png",
+      "full": "允32一.bdi_py_26_light_thumb.png",
+      "file_id": "0200273efcbb940ef171a406b14bc3f7"
     }
   ]
 }
